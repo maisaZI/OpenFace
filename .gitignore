@@ -1,0 +1,23 @@
+# Local Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# User-specific settings (may contain local Windows paths)
+config.json
+
+# Downloaded model and generated experiment data
+models/
+runtime/
+sessions/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives and logs
+*.zip
+*.log

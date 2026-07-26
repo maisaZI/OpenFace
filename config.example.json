@@ -1,0 +1,10 @@
+{
+  "openface_exe": "C:\\OpenFace_2.2.0_win_x64\\FeatureExtraction.exe",
+  "camera_index": 0,
+  "camera_width": 640,
+  "camera_height": 480,
+  "camera_fps": 30,
+  "chunk_seconds": 2.0,
+  "max_pending_chunks": 2,
+  "openface_extra_args": []
+}
